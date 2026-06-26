@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Dataset (960 gambar batik)
+Batik Nitik 960/
+
+# Model & features (file besar hasil training)
+models/
+features/
+
+# Temp upload
+temp_upload.jpg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
