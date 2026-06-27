@@ -1,6 +1,7 @@
 import os
 import pickle
 import base64
+import zipfile
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -14,6 +15,12 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATASET_PATH = os.path.join(BASE_DIR, "Batik Nitik 960")
 MODEL_DIR = os.path.join(BASE_DIR, "models")
 FEATURES_DIR = os.path.join(BASE_DIR, "features")
+
+if not os.path.isdir(DATASET_PATH):
+    zip_path = os.path.join(BASE_DIR, "Batik Nitik 960.zip")
+    if os.path.isfile(zip_path):
+        with zipfile.ZipFile(zip_path, "r") as zf:
+            zf.extractall(BASE_DIR)
 
 PRIMARY = "#0B1120"
 ACCENT = "#F59E0B"
