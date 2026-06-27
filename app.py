@@ -185,7 +185,6 @@ div[data-testid="stFileUploader"] > div:not([data-testid="stFileUploaderDropzone
 st.markdown(f"""<div class="hero-fullbleed" style="background: #0B1120; background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 30px 30px; padding: 3rem 3rem 5rem;">
 
 <div style="text-align:center;">
-<p style="color:#F59E0B;font-weight:700;font-size:0.85rem;letter-spacing:2px;margin-bottom:1rem;text-transform:uppercase;">Data Mining - Kelompok 2</p>
 <h1 style="color:#FFFFFF;font-size:clamp(2rem, 5vw, 3.5rem);font-weight:800;margin-bottom:2rem;line-height:1.2;">Klasifikasi Motif <span style="color:#F59E0B;">Batik Nitik</span></h1>
 
 </div>
