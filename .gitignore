@@ -6,6 +6,9 @@ __pycache__/
 # Dataset (960 gambar batik)
 Batik Nitik 960/
 
+# Features & Model
+models/
+features/
 
 # Temp upload
 temp_upload.jpg
