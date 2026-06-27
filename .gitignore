@@ -7,8 +7,7 @@ __pycache__/
 Batik Nitik 960/
 
 # Features & Model
-models/
-features/
+
 
 # Temp upload
 temp_upload.jpg
@@ -20,3 +19,6 @@ temp_upload.jpg
 # OS
 .DS_Store
 Thumbs.db
+
+venv/
+.venv/

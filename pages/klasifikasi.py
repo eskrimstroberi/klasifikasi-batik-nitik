@@ -141,34 +141,10 @@ Pilih foto motif batik nitik yang ingin diklasifikasikan. Sistem akan menganalis
 </span>
 </div>""", unsafe_allow_html=True)
 
-                # ---------- GAMBAR REFERENSI (motif dari dataset) ----------
-                ref_mask = retrieval_metadata["label"] == pred_label
-                ref_path = None
-                if ref_mask.any():
-                    ref_row = retrieval_metadata[ref_mask].iloc[0]
-                    ref_path = os.path.join(DATASET_PATH, ref_row["filename"])
-
-                # ---------- FILOSOFI (dengan gambar referensi) ----------
+                # ---------- FILOSOFI ----------
                 philosophy = get_philosophy(pred_label)
                 if philosophy:
-                    ref_b64 = ""
-                    if ref_path and os.path.exists(ref_path):
-                        ref_b64 = get_image_base64(ref_path)
-
-                    if ref_b64:
-                        st.markdown(f"""<div style="display:flex;gap:1rem;background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border:1px solid #FDE68A;border-radius:16px;padding:0;margin-bottom:1.5rem;overflow:hidden;">
-<div style="flex:0 0 120px;min-height:120px;background:{PRIMARY};display:flex;align-items:center;justify-content:center;">
-<img src="data:image/jpeg;base64,{ref_b64}" style="width:100%;height:120px;object-fit:cover;display:block;">
-</div>
-<div style="flex:1;padding:1rem 1.25rem;">
-<p style="font-size:0.65rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#B45309;margin:0 0 0.3rem 0;">
-<i class="fas fa-book-open" style="margin-right:0.4rem;"></i>Filosofi Motif
-</p>
-<p style="color:#92400E;font-size:0.9rem;font-weight:500;margin:0;line-height:1.6;">{philosophy}</p>
-</div>
-</div>""", unsafe_allow_html=True)
-                    else:
-                        st.markdown(f"""<div style="background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border:1px solid #FDE68A;border-radius:16px;padding:1rem 1.25rem;margin-bottom:1.5rem;">
+                    st.markdown(f"""<div style="background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border:1px solid #FDE68A;border-radius:16px;padding:1rem 1.25rem;margin-bottom:1.5rem;">
 <p style="font-size:0.65rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#B45309;margin:0 0 0.3rem 0;">
 <i class="fas fa-book-open" style="margin-right:0.4rem;"></i>Filosofi Motif
 </p>
